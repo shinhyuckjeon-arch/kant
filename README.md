@@ -29,3 +29,4 @@ env -u ROBOT_NAME bash run.sh
 ## Safety
 
 비밀번호, 토큰, 개인 키, 개인정보를 커밋하지 않습니다.
+Git SSH connection test
